@@ -23,7 +23,7 @@ I'm a student developer with **5 years of programming experience** and an intere
 <span id="featured-projects"></span>
 ## Featured Projects
 
-A selection of projects I've built and contributed to. Scroll sideways or swipe to explore each project.
+A selection of projects I’ve built and contributed to.
 
 <div class="projects-controls" aria-label="Project gallery instructions">
   <span>Scroll sideways or swipe to explore projects</span>
@@ -38,15 +38,13 @@ A selection of projects I've built and contributed to. Scroll sideways or swipe 
         <p class="project-meta">Swift · SwiftUI · macOS 13+</p>
       </div>
     </div>
-    <p>A small macOS notes app with quick capture, Notepad, and rich text formatting.</p>
+    <p>A quiet macOS notes app with a floating quicknote and full Notepad.</p>
     <h4>Quick features</h4>
     <ul>
-      <li>⌥Q · Floating Quick Note</li>
-      <li>⇧⌥Q · Full Notepad</li>
+      <li>⌥Q · Floating quicknote</li>
+      <li>⇧⌥Q · Notepad stays on top</li>
       <li>Local autosave</li>
       <li>Bold · Italic · Underline · Strikethrough</li>
-      <li>Draggable floating window</li>
-      <li>Toolbar toggle</li>
     </ul>
     <div class="project-links"><a class="quicknote-site-cta" href="https://waynetay.github.io/portfolio/quicknote/">Visit the quicknote website <span aria-hidden="true">↗</span></a></div>
     <div class="project-links"><a href="https://github.com/waynetay/quicknote/releases/tag/1.8">Download v1.8 ↗</a></div>
