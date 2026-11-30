@@ -1054,3 +1054,80 @@ a:hover, a:focus-visible { color: var(--accent-hover) !important; }
 .organization-mark img { display: block; width: auto; max-width: 150px; max-height: 44px; object-fit: contain; }
 .organization-mark-school img { width: 44px; height: 44px; }
 
+/* Final polish: clearer reading rhythm and complete project cards. */
+#portfolio-content > p:first-child {
+  max-width: 74ch;
+  color: rgba(255,255,255,.82);
+  font-size: 1.02rem;
+  line-height: 1.8;
+}
+
+#portfolio-content > ul:first-of-type {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 28px;
+  max-width: 780px;
+  margin: 20px 0 38px;
+  padding: 0;
+  list-style: none;
+}
+
+#portfolio-content > ul:first-of-type li {
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(255,255,255,.09);
+}
+
+#portfolio-content > ul:first-of-type li::marker {
+  content: "";
+}
+
+.projects-scroll {
+  gap: 16px;
+  padding: 12px 2px 20px;
+  scrollbar-color: rgba(255,255,255,.24) transparent;
+}
+
+.project-card {
+  flex: 0 0 100% !important;
+  width: 100% !important;
+  min-width: 100% !important;
+  max-width: 100% !important;
+  border: 1px solid rgba(255,255,255,.12) !important;
+  border-radius: 16px;
+  background: #0d0d12 !important;
+}
+
+.project-card::before,
+.project-card::after {
+  display: none !important;
+}
+
+.project-card-heading {
+  gap: 18px;
+}
+
+.project-card h3 {
+  font-size: clamp(1.15rem, 2vw, 1.35rem) !important;
+}
+
+.project-card ul {
+  padding-left: 1.2em;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid rgba(255,255,255,.72);
+  outline-offset: 3px;
+}
+
+@media (max-width: 640px) {
+  #portfolio-content > ul:first-of-type {
+    grid-template-columns: 1fr;
+    gap: 0;
+    margin: 16px 0 28px;
+  }
+
+  .project-card-heading {
+    gap: 12px;
+  }
+}
