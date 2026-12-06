@@ -739,3 +739,16 @@ h1 span, h2 span { color: var(--text); }
   .hero .preview-float img { clip-path: inset(0 round 20px); }
   .notepad-showcase .preview-main img { clip-path: inset(6.8% 6.5% 5.3% round 20px); }
 }
+
+/* Crop the remaining white matte below the Notepad window. */
+.notepad-showcase .preview-main img {
+  clip-path: inset(6.8% 6.5% 8.2% round 30px);
+}
+.note-sample-notepad img {
+  clip-path: inset(2.8% 2.8% 3.6% round 30px);
+}
+@media (max-width: 560px) {
+  .notepad-showcase .preview-main img {
+    clip-path: inset(6.8% 6.5% 8.2% round 20px);
+  }
+}
