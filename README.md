@@ -38,16 +38,17 @@ A selection of projects I’ve built and contributed to.
         <p class="project-meta">Swift · SwiftUI · macOS 13+</p>
       </div>
     </div>
-    <p>A quiet macOS notes app with a floating quicknote and full Notepad.</p>
+    <p>A menu bar notes app with a floating Quick Note and a full Notepad for longer writing.</p>
     <h4>Quick features</h4>
     <ul>
-      <li>⌥Q · Floating quicknote</li>
-      <li>⇧⌥Q · Notepad stays on top</li>
-      <li>Local autosave</li>
-      <li>Bold · Italic · Underline · Strikethrough</li>
+      <li>⌥Q · Floating quicknote above your apps</li>
+      <li>⇧⌥Q · Full Notepad for longer notes</li>
+      <li>Bold · Italic · Underline · Bullet lists</li>
+      <li>Lists continue on Enter and end on a blank bullet</li>
+      <li>Separate notes, saved locally</li>
     </ul>
     <div class="project-links"><a class="quicknote-site-cta" href="https://waynetay.github.io/portfolio/quicknote/">Visit the quicknote website <span aria-hidden="true">↗</span></a></div>
-    <div class="project-links"><a href="https://github.com/waynetay/quicknote/releases/tag/1.8">Download v1.8 ↗</a></div>
+    <div class="project-links"><a href="https://github.com/waynetay/quicknote/releases/tag/2.0">Download v2.0 ↗</a></div>
   </article>
   <article class="project-card">
     <div class="project-card-heading">
