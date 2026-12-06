@@ -941,3 +941,44 @@ h1 span, h2 span { color: var(--text); }
   .notepad-showcase .preview { width: 100%; }
   #shortcuts.shortcuts.section { width: 100%; margin-bottom: 22px; }
 }
+
+
+/* Place keyboard shortcuts alongside the full Notepad preview. */
+.notepad-showcase { margin: 0 auto 54px; }
+.notepad-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(245px, .9fr);
+  gap: clamp(22px, 3.5vw, 44px);
+  align-items: center;
+}
+.notepad-preview { min-width: 0; }
+.notepad-preview .preview { width: 100%; margin: 0; }
+.notepad-preview .preview-main img { width: 100%; }
+.notepad-preview .notepad-caption { margin-top: 10px; text-align: left; }
+.notepad-shortcuts {
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: 20px;
+  background: var(--surface);
+}
+.notepad-shortcuts h2 {
+  margin: 0 0 18px;
+  font-size: clamp(1.5rem, 2.2vw, 2rem);
+  line-height: 1.08;
+}
+.notepad-shortcuts .shortcut-list > div { gap: 6px; padding: 10px 0; }
+.notepad-shortcuts .shortcut-list > div span { font-size: .84rem; }
+.notepad-shortcuts kbd { min-width: 32px; padding-inline: 7px; font-size: .78rem; }
+.notepad-shortcuts .shortcut-list > p { font-size: .76rem; }
+@media (max-width: 760px) {
+  .notepad-layout { grid-template-columns: minmax(0, 1.45fr) minmax(225px, .9fr); gap: 18px; }
+  .notepad-shortcuts { padding: 16px; }
+}
+@media (max-width: 620px) {
+  .notepad-layout { grid-template-columns: 1fr; gap: 20px; }
+  .notepad-preview .preview { width: min(100%, 520px); margin-inline: auto; }
+  .notepad-preview .notepad-caption { text-align: center; }
+  .notepad-shortcuts { padding: 20px; }
+  .notepad-shortcuts h2 { font-size: 1.8rem; }
+}
