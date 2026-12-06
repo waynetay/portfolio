@@ -716,3 +716,26 @@ h1 span, h2 span { color: var(--text); }
   .hero .preview-float img { clip-path: inset(6.8% 7% 5.5% round 20px); }
   .notepad-showcase .preview-main img { clip-path: inset(6.8% 6.5% 5.3% round 20px); }
 }
+
+
+/* Final image framing: retain the note UI and remove the screenshot mats. */
+.hero .preview-float {
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.hero .preview-float img { clip-path: inset(0 round 24px); }
+.notepad-showcase .preview-main { background: transparent; }
+.notepad-showcase .preview-main img {
+  clip-path: inset(6.8% 6.5% 5.3% round 30px);
+}
+.note-sample-quick img { clip-path: inset(0 round 24px); }
+.note-sample-notepad img {
+  clip-path: inset(2.8% 2.8% 2.2% round 30px);
+}
+@media (max-width: 560px) {
+  .hero .preview-float img { clip-path: inset(0 round 20px); }
+  .notepad-showcase .preview-main img { clip-path: inset(6.8% 6.5% 5.3% round 20px); }
+}
