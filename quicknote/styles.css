@@ -826,3 +826,76 @@ h1 span, h2 span { color: var(--text); }
   .note-sample-quick img { width: min(72%, 300px); }
   .section { padding: 52px 0; }
 }
+
+
+/* Give both examples one shared frame and caption baseline. */
+.hero .preview { max-width: 430px; }
+.hero .preview-float { max-width: 430px; }
+.notepad-heading { display: none; }
+.notepad-showcase .preview {
+  width: min(100%, 760px);
+  margin-inline: auto;
+}
+.notepad-showcase .preview-main img {
+  width: 100%;
+  height: auto;
+}
+.notepad-caption {
+  margin: 12px 0 0;
+  color: var(--muted);
+  font-size: .88rem;
+  text-align: center;
+}
+.sample-grid {
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+  align-items: stretch;
+  gap: 24px;
+  padding: 22px;
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: 22px;
+  background: rgba(255,255,255,.018);
+}
+.note-sample {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+.note-sample img {
+  width: 100%;
+  height: clamp(260px, 42vw, 420px);
+  object-fit: contain;
+}
+.note-sample-quick img { width: 100%; margin-inline: 0; }
+.note-sample-notepad img { width: 100%; }
+.note-sample figcaption {
+  min-height: 54px;
+  margin-top: auto;
+  align-items: baseline;
+  padding: 12px 0 0;
+}
+.shortcuts.section {
+  width: min(var(--content), calc(100% - 52px));
+  margin-top: -28px;
+  padding: 22px 26px;
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: 18px;
+  background: var(--surface);
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+  gap: 24px;
+}
+.shortcuts h2 { font-size: clamp(1.75rem, 3vw, 2.35rem); }
+.shortcut-list > div { padding: 8px 0; }
+.shortcut-list > p { margin-top: 10px; }
+@media (max-width: 760px) {
+  .sample-grid { padding: 16px; gap: 16px; }
+  .note-sample img { height: clamp(240px, 42vw, 340px); }
+  .shortcuts.section { margin-top: -18px; padding: 20px; }
+}
+@media (max-width: 560px) {
+  .hero .preview, .hero .preview-float { max-width: 390px; }
+  .sample-grid { grid-template-columns: 1fr; padding: 15px; }
+  .note-sample img { height: auto; max-height: 390px; }
+  .note-sample-quick img { width: min(100%, 320px); margin-inline: auto; }
+  .note-sample figcaption { min-height: 0; }
+  .shortcuts.section { width: calc(100% - 40px); margin-top: 0; }
+}
