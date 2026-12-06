@@ -982,3 +982,28 @@ h1 span, h2 span { color: var(--text); }
   .notepad-shortcuts { padding: 20px; }
   .notepad-shortcuts h2 { font-size: 1.8rem; }
 }
+
+
+/* Tighten the image bounds so the Notepad window fills its column better. */
+.notepad-layout {
+  grid-template-columns: minmax(0, 1.85fr) minmax(245px, .85fr);
+  gap: clamp(18px, 2.8vw, 34px);
+}
+.notepad-preview .preview-main { overflow: hidden; }
+.notepad-preview .preview-main img {
+  width: 108%;
+  max-width: none;
+  margin-left: -4%;
+}
+.notepad-shortcuts h2 {
+  font-size: clamp(1.8rem, 2.7vw, 2.3rem);
+}
+@media (max-width: 760px) {
+  .notepad-layout { grid-template-columns: minmax(0, 1.45fr) minmax(225px, .9fr); }
+  .notepad-preview .preview-main img { width: 106%; margin-left: -3%; }
+}
+@media (max-width: 620px) {
+  .notepad-layout { grid-template-columns: 1fr; }
+  .notepad-preview .preview-main img { width: 100%; margin-left: 0; }
+  .notepad-shortcuts h2 { font-size: 1.9rem; }
+}
