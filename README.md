@@ -110,7 +110,6 @@ A member for two years and counting, gaining experience in mobile application de
 
 ### ARC@SST — Applied Research Club
 
-<a class="organization-mark organization-mark-school" href="https://www.sst.edu.sg/student-experience/cca/applied-research-club-arc-sst/" target="_blank" rel="noopener"><img src="https://isomer-user-content.by.gov.sg/850/1b27427d-416b-476f-99ef-d2cc53e870f3/SST_favicon.png" alt="School of Science and Technology logo for ARC@SST"></a>
 
 A member of the first batch of ARC@SST, participating in applied research and school activities.
 
@@ -183,7 +182,7 @@ I'm continuing to develop my programming skills through collaborative projects, 
 
 - **GitHub:** [@waynetay](https://github.com/waynetay)
 - **Personal Email:** [waynetay811@gmail.com](mailto:waynetay811@gmail.com)
-- **School Email:** [tay_an_zhi_wayne@ssts.edu.sg](mailto:tay_an_zhi_wayne@ssts.edu.sg)
+- **School Email:** [tay_an_zhi_wayne@s2025.ssts.edu.sg](mailto:tay_an_zhi_wayne@s2025.ssts.edu.sg)
 
 
 </div>
