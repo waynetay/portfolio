@@ -752,3 +752,13 @@ h1 span, h2 span { color: var(--text); }
     clip-path: inset(6.8% 6.5% 8.2% round 20px);
   }
 }
+
+/* The uploaded Notepad screenshot has a deeper white matte below the window. */
+.notepad-showcase .preview-main img {
+  clip-path: inset(6.8% 6.5% 12.5% round 30px);
+}
+@media (max-width: 560px) {
+  .notepad-showcase .preview-main img {
+    clip-path: inset(6.8% 6.5% 12.5% round 20px);
+  }
+}
