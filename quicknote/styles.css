@@ -762,3 +762,16 @@ h1 span, h2 span { color: var(--text); }
     clip-path: inset(6.8% 6.5% 12.5% round 20px);
   }
 }
+
+/* Clip the bright source-image rim at its outside edge. */
+.hero .preview-float img { clip-path: inset(1% round 26px); }
+.notepad-showcase .preview-main img {
+  clip-path: inset(6.8% 7.6% 12.5% round 30px);
+}
+.note-sample-quick img { clip-path: inset(.8% round 24px); }
+@media (max-width: 560px) {
+  .hero .preview-float img { clip-path: inset(1% round 20px); }
+  .notepad-showcase .preview-main img {
+    clip-path: inset(6.8% 7.6% 12.5% round 20px);
+  }
+}
