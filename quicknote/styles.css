@@ -547,3 +547,85 @@ h1 span, h2 span { color: var(--text); }
   .notepad-heading > p:last-child { font-size: .88rem; }
   .notepad-showcase .preview { width: 100%; }
 }
+
+
+/* Paired note examples */
+.sample-showcase {
+  width: min(var(--content), calc(100% - 52px));
+  margin: 0 auto 96px;
+  padding: 68px 0 0;
+  border-top: 1px solid rgba(255,255,255,.09);
+}
+.sample-heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(220px, .58fr);
+  gap: 42px;
+  align-items: end;
+  margin-bottom: 28px;
+}
+.sample-heading .eyebrow { margin-bottom: 13px; }
+.sample-heading h2 {
+  margin: 0;
+  font-size: clamp(2.15rem, 4vw, 3.15rem);
+}
+.sample-heading > p {
+  max-width: 350px;
+  margin: 0 0 4px;
+  color: var(--muted);
+  font-size: .93rem;
+}
+.sample-grid {
+  display: grid;
+  grid-template-columns: minmax(0, .82fr) minmax(0, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+.note-sample {
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,.1);
+  border-radius: 18px;
+  background: #0d0d11;
+}
+.note-sample img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #08080c;
+}
+.note-sample figcaption {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 15px 17px 17px;
+  border-top: 1px solid rgba(255,255,255,.07);
+}
+.sample-index {
+  padding-top: 2px;
+  color: var(--accent-light);
+  font: 600 .68rem ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+.note-sample figcaption > span:last-child {
+  display: grid;
+  gap: 2px;
+}
+.note-sample figcaption strong {
+  font-size: .9rem;
+  font-weight: 620;
+}
+.note-sample figcaption small {
+  color: var(--muted);
+  font-size: .78rem;
+}
+@media (max-width: 760px) {
+  .sample-showcase { margin-bottom: 72px; padding-top: 48px; }
+  .sample-heading { grid-template-columns: 1fr; gap: 12px; margin-bottom: 22px; }
+  .sample-heading > p { max-width: 500px; }
+  .sample-grid { grid-template-columns: minmax(0, .88fr) minmax(0, 1fr); gap: 12px; }
+  .note-sample figcaption { padding: 12px 11px 14px; }
+}
+@media (max-width: 560px) {
+  .sample-showcase { width: calc(100% - 40px); }
+  .sample-grid { grid-template-columns: 1fr; gap: 14px; }
+}
