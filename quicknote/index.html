@@ -7,7 +7,7 @@
   <meta name="description" content="quicknote is a macOS notes app with a floating Quick Note, full Notepad, rich text, bullet lists, and local autosave.">
   <title>quicknote — Notes, right when you need them</title>
   <link rel="icon" href="../assets/images/AppIcon.png">
-  <link rel="stylesheet" href="styles.css?v=28">
+  <link rel="stylesheet" href="styles.css?v=29">
 </head>
 <body>
   <header class="site-header">
@@ -90,7 +90,7 @@
         <figure class="note-sample note-demo note-sample-quick">
           <div class="demo-window demo-window-quick" data-note-demo="quick">
             <div class="demo-note-header">
-              <span class="demo-note-icon" aria-hidden="true"></span>
+              <svg class="demo-note-icon" viewBox="0 0 18 18" aria-hidden="true"><rect x="2.25" y="2.25" width="13.5" height="13.5" rx="3"/><path d="M5.5 7h7M5.5 10h7"/></svg>
               <strong>quicknote</strong>
               <span class="demo-saved" aria-live="polite">DEMO</span>
               <button class="demo-reset" type="button" aria-label="Reset Quick Note demo" title="Reset this sample">↺</button>
@@ -99,16 +99,11 @@
               <button type="button" data-command="bold" aria-label="Bold" aria-pressed="false"><strong>B</strong></button>
               <button type="button" data-command="italic" aria-label="Italic" aria-pressed="false"><em>I</em></button>
               <button type="button" data-command="underline" aria-label="Underline" aria-pressed="false"><u>U</u></button>
-              <button type="button" data-command="insertUnorderedList" aria-label="Bullet list" aria-pressed="false"><span class="demo-list-icon" aria-hidden="true">☷</span></button>
+              <button type="button" data-command="insertUnorderedList" aria-label="Bullet list" aria-pressed="false"><span class="demo-list-icon" aria-hidden="true"><svg viewBox="0 0 18 18"><circle cx="3" cy="4" r="1"/><circle cx="3" cy="9" r="1"/><circle cx="3" cy="14" r="1"/><path d="M7 4h8M7 9h8M7 14h8"/></svg></span></button>
             </div>
             <div class="demo-editor" contenteditable="true" role="textbox" aria-label="Editable Quick Note demo" aria-multiline="true" spellcheck="false" data-placeholder="Write a quick note">
               <p><strong>Today</strong></p>
-              <p><u>Work</u></p>
-              <ul><li>Reply to messages</li><li>Finish the project outline</li><li>Review the latest draft</li></ul>
-              <p><u>Home</u></p>
-              <ul><li>Pick up groceries</li><li>Water the plants</li><li>Take out the trash</li></ul>
-              <p><u>Personal</u></p>
-              <ul><li>Book a dentist appointment</li><li>Go for a walk</li></ul>
+              <ul><li>Reply to messages</li><li>Review the latest draft</li><li>Pick up groceries</li></ul>
             </div>
           </div>
           <figcaption><span><strong>Quick Note</strong><small>A small space for the next thought.</small></span></figcaption>
@@ -117,7 +112,7 @@
           <div class="demo-window demo-window-notepad" data-note-demo="notepad">
             <div class="demo-traffic-lights" aria-hidden="true"><i></i><i></i><i></i></div>
             <div class="demo-note-header">
-              <span class="demo-note-icon" aria-hidden="true"></span>
+              <svg class="demo-note-icon" viewBox="0 0 18 18" aria-hidden="true"><rect x="2.25" y="2.25" width="13.5" height="13.5" rx="3"/><path d="M5.5 7h7M5.5 10h7"/></svg>
               <strong>quicknote</strong>
               <span class="demo-saved" aria-live="polite">DEMO</span>
               <button class="demo-reset" type="button" aria-label="Reset Notepad demo" title="Reset this sample">↺</button>
@@ -128,7 +123,7 @@
                 <button type="button" data-command="bold" aria-label="Bold" aria-pressed="false"><strong>B</strong></button>
                 <button type="button" data-command="italic" aria-label="Italic" aria-pressed="false"><em>I</em></button>
                 <button type="button" data-command="underline" aria-label="Underline" aria-pressed="false"><u>U</u></button>
-                <button type="button" data-command="insertUnorderedList" aria-label="Bullet list" aria-pressed="false"><span class="demo-list-icon" aria-hidden="true">☷</span></button>
+                <button type="button" data-command="insertUnorderedList" aria-label="Bullet list" aria-pressed="false"><span class="demo-list-icon" aria-hidden="true"><svg viewBox="0 0 18 18"><circle cx="3" cy="4" r="1"/><circle cx="3" cy="9" r="1"/><circle cx="3" cy="14" r="1"/><path d="M7 4h8M7 9h8M7 14h8"/></svg></span></button>
               </div>
               <div class="demo-editor" contenteditable="true" role="textbox" aria-label="Editable Notepad demo" aria-multiline="true" spellcheck="false" data-placeholder="Start writing">
                 <p><strong>Portfolio refresh</strong></p>
