@@ -260,49 +260,8 @@
       document.querySelectorAll("[data-note-demo]").forEach((demo) => {
         const editor = demo.querySelector(".demo-editor");
         const status = demo.querySelector(".demo-saved");
-        const legacyKey = "quicknote-web-demo-" + demo.dataset.noteDemo;
-        const key = legacyKey + "-v2";
-        let savedRange = null;
         const initial = editor.innerHTML;
-        const normalizeText = (markup) => {
-          const node = document.createElement("div");
-          node.innerHTML = markup;
-          return node.textContent.replace(/\s+/g, " ").trim();
-        };
-        const oldQuickSample = "Today Work Reply to messages Finish the project outline Review the latest draft Home Pick up groceries Water the plants Take out the trash Personal Book a dentist appointment Go for a walk";
-        let saveTimer;
-
-        try {
-          let saved = localStorage.getItem(key);
-          if (saved && demo.dataset.noteDemo === "quick" && normalizeText(saved) === oldQuickSample) {
-            localStorage.removeItem(key);
-            saved = null;
-          }
-          if (!saved) {
-            const legacy = localStorage.getItem(legacyKey);
-            if (legacy) {
-              const legacyText = normalizeText(legacy);
-              if (!(demo.dataset.noteDemo === "quick" && legacyText === oldQuickSample)) {
-                localStorage.setItem(key, legacy);
-                saved = legacy;
-              }
-            }
-          }
-          if (saved) editor.innerHTML = cleanHTML(saved);
-        } catch (_) {}
-
-        const save = () => {
-          status.textContent = "SAVING";
-          clearTimeout(saveTimer);
-          saveTimer = setTimeout(() => {
-            try {
-              localStorage.setItem(key, cleanHTML(editor.innerHTML));
-              status.textContent = "SAVED HERE";
-            } catch (_) {
-              status.textContent = "DEMO";
-            }
-          }, 250);
-        };
+        const save = () => { status.textContent = "DEMO"; };
 
         const rememberSelection = () => {
           const selection = window.getSelection();
