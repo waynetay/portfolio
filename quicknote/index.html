@@ -319,7 +319,6 @@
         if (reset) {
           reset.addEventListener("click", () => {
             editor.innerHTML = initial;
-            try { localStorage.removeItem(key); } catch (_) {}
             status.textContent = "DEMO";
             editor.focus();
             save();
