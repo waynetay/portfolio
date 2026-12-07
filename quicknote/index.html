@@ -268,7 +268,7 @@
           if (!saved) {
             const legacy = localStorage.getItem(legacyKey);
             if (legacy) {
-              const legacyText = new DOMParser().parseFromString(legacy, "text/html").body.textContent.replace(/\\s+/g, " ").trim();
+              const legacyText = new DOMParser().parseFromString(legacy, "text/html").body.textContent.replace(/\s+/g, " ").trim();
               const oldQuickSample = "Today Work Reply to messages Finish the project outline Review the latest draft Home Pick up groceries Water the plants Take out the trash Personal Book a dentist appointment Go for a walk";
               if (!(demo.dataset.noteDemo === "quick" && legacyText === oldQuickSample)) {
                 localStorage.setItem(key, legacy);
