@@ -1261,13 +1261,13 @@ h1 span, h2 span { color: var(--text); }
 }
 .demo-list-icon svg path { fill: none; }
 .demo-grid { align-items: start; }
-.note-demo-quick .demo-editor { min-height: 175px; }
-.note-demo-notepad .demo-window { min-height: 520px; }
+.note-sample-quick .demo-editor { min-height: 175px; }
+.note-sample-notepad .demo-window { min-height: 520px; }
 @media (max-width: 760px) {
-  .note-demo-quick .demo-editor { min-height: 160px; }
-  .note-demo-notepad .demo-window { min-height: 480px; }
+  .note-sample-quick .demo-editor { min-height: 160px; }
+  .note-sample-notepad .demo-window { min-height: 480px; }
 }
 @media (max-width: 560px) {
-  .note-demo-quick .demo-editor { min-height: 160px; }
-  .note-demo-notepad .demo-window { min-height: 0; }
+  .note-sample-quick .demo-editor { min-height: 160px; }
+  .note-sample-notepad .demo-window { min-height: 0; }
 }
