@@ -93,7 +93,7 @@
               <span class="demo-note-icon" aria-hidden="true"></span>
               <strong>quicknote</strong>
               <span class="demo-saved" aria-live="polite">DEMO</span>
-              <button class="demo-close" type="button" aria-label="Reset Quick Note demo" title="Reset demo">×</button>
+              <button class="demo-reset" type="button" aria-label="Reset Quick Note demo" title="Reset this sample">↺</button>
             </div>
             <div class="demo-toolbar" role="toolbar" aria-label="Quick Note formatting">
               <button type="button" data-command="bold" aria-label="Bold" aria-pressed="false"><strong>B</strong></button>
@@ -120,6 +120,7 @@
               <span class="demo-note-icon" aria-hidden="true"></span>
               <strong>quicknote</strong>
               <span class="demo-saved" aria-live="polite">DEMO</span>
+              <button class="demo-reset" type="button" aria-label="Reset Notepad demo" title="Reset this sample">↺</button>
             </div>
             <div class="demo-notepad-content">
               <h3>notepad</h3>
@@ -322,7 +323,7 @@
           save();
         });
 
-        const reset = demo.querySelector(".demo-close");
+        const reset = demo.querySelector(".demo-reset");
         if (reset) {
           reset.addEventListener("click", () => {
             editor.innerHTML = initial;
