@@ -1382,3 +1382,15 @@ h1 span, h2 span { color: var(--text); }
     flex-basis: 400px;
   }
 }
+
+
+/* The demo is a fixed writing surface: keep overflow inside the box clipped. */
+.demo-window-quick .demo-editor,
+.demo-window-notepad .demo-editor,
+.demo-notepad-content .demo-editor {
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+.demo-list-icon svg circle {
+  r: .65;
+}
