@@ -1393,3 +1393,13 @@ h1 span, h2 span { color: var(--text); }
 .demo-list-icon svg circle {
   r: .65;
 }
+
+
+/* Give the demo writing a slightly stronger medium weight. */
+.demo-editor {
+  font-weight: 500;
+}
+.demo-editor strong,
+.demo-editor b {
+  font-weight: 600;
+}
