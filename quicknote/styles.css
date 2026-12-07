@@ -1271,3 +1271,65 @@ h1 span, h2 span { color: var(--text); }
   .note-sample-quick .demo-editor { min-height: 160px; }
   .note-sample-notepad .demo-window { min-height: 0; }
 }
+
+
+/* Fixed-size, typeable demo windows with a consistent Inter writing face. */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+.demo-window-quick,
+.demo-window-notepad {
+  height: 440px;
+  min-height: 440px;
+  max-height: 440px;
+}
+.demo-notepad-content {
+  min-height: 0;
+  overflow: hidden;
+}
+.demo-editor {
+  box-sizing: border-box;
+  min-height: 0;
+  height: 100%;
+  flex: 1 1 auto;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.65;
+}
+.demo-notepad-content .demo-editor {
+  min-height: 0;
+  height: auto;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+}
+.demo-toolbar { gap: 5px; }
+.demo-toolbar button {
+  min-width: 28px;
+  width: 28px;
+  height: 26px;
+  padding: 0;
+  border-radius: 6px;
+  font-size: .76rem;
+}
+.demo-toolbar button.is-active {
+  border-color: rgba(139,99,255,.55);
+  background: rgba(139,99,255,.16);
+  color: #c9b8ff;
+}
+.demo-editor:focus { outline: none; }
+@media (max-width: 760px) {
+  .demo-window-quick, .demo-window-notepad {
+    height: 420px;
+    min-height: 420px;
+    max-height: 420px;
+  }
+}
+@media (max-width: 560px) {
+  .demo-window-quick, .demo-window-notepad {
+    height: 400px;
+    min-height: 400px;
+    max-height: 400px;
+  }
+}
