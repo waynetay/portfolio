@@ -78,26 +78,69 @@
       </div>
     </section>
 
-    <section class="sample-showcase" aria-labelledby="sample-title">
-      <div class="sample-heading">
+    <section class="sample-showcase demo-showcase" aria-labelledby="sample-title">
+      <div class="sample-heading demo-heading">
         <div>
-          
-          <h2 id="sample-title">Different notes.<br><span>Same workspace.</span></h2>
+          <p class="eyebrow">TRY IT HERE</p>
+          <h2 id="sample-title">Write a quick note.<br><span>Open more room.</span></h2>
         </div>
-        <p></p>
+        <p>Type and format in either demo. Your changes stay in this browser.</p>
       </div>
-      <div class="sample-grid">
-        <figure class="note-sample note-sample-quick">
-          <img src="../assets/images/quicknote-quick-sample.png" alt="Quick Note showing a categorized to-do list with bullets" loading="lazy" decoding="async">
-          <figcaption>
-            <span><strong>Quick Note</strong><small>A list to capture and carry on.</small></span>
-          </figcaption>
+      <div class="sample-grid demo-grid">
+        <figure class="note-sample note-demo note-sample-quick">
+          <div class="demo-window demo-window-quick" data-note-demo="quick">
+            <div class="demo-note-header">
+              <span class="demo-note-icon" aria-hidden="true"></span>
+              <strong>quicknote</strong>
+              <span class="demo-saved" aria-live="polite">DEMO</span>
+              <button class="demo-close" type="button" aria-label="Reset Quick Note demo" title="Reset demo">×</button>
+            </div>
+            <div class="demo-toolbar" role="toolbar" aria-label="Quick Note formatting">
+              <button type="button" data-command="bold" aria-label="Bold" aria-pressed="false"><strong>B</strong></button>
+              <button type="button" data-command="italic" aria-label="Italic" aria-pressed="false"><em>I</em></button>
+              <button type="button" data-command="underline" aria-label="Underline" aria-pressed="false"><u>U</u></button>
+              <button type="button" data-command="insertUnorderedList" aria-label="Bullet list" aria-pressed="false"><span class="demo-list-icon" aria-hidden="true">☷</span></button>
+            </div>
+            <div class="demo-editor" contenteditable="true" role="textbox" aria-label="Editable Quick Note demo" aria-multiline="true" spellcheck="false" data-placeholder="Write a quick note">
+              <p><strong>Today</strong></p>
+              <p><u>Work</u></p>
+              <ul><li>Reply to messages</li><li>Finish the project outline</li><li>Review the latest draft</li></ul>
+              <p><u>Home</u></p>
+              <ul><li>Pick up groceries</li><li>Water the plants</li><li>Take out the trash</li></ul>
+              <p><u>Personal</u></p>
+              <ul><li>Book a dentist appointment</li><li>Go for a walk</li></ul>
+            </div>
+          </div>
+          <figcaption><span><strong>Quick Note</strong><small>A small space for the next thought.</small></span></figcaption>
         </figure>
-        <figure class="note-sample note-sample-notepad">
-          <img src="../assets/images/quicknote-notepad-sample.png" alt="Notepad showing a longer portfolio refresh plan with headings and bullets" loading="lazy" decoding="async">
-          <figcaption>
-            <span><strong>Notepad</strong><small>More room for a plan to take shape.</small></span>
-          </figcaption>
+        <figure class="note-sample note-demo note-sample-notepad">
+          <div class="demo-window demo-window-notepad" data-note-demo="notepad">
+            <div class="demo-traffic-lights" aria-hidden="true"><i></i><i></i><i></i></div>
+            <div class="demo-note-header">
+              <span class="demo-note-icon" aria-hidden="true"></span>
+              <strong>quicknote</strong>
+              <span class="demo-saved" aria-live="polite">DEMO</span>
+            </div>
+            <div class="demo-notepad-content">
+              <h3>notepad</h3>
+              <div class="demo-toolbar" role="toolbar" aria-label="Notepad formatting">
+                <button type="button" data-command="bold" aria-label="Bold" aria-pressed="false"><strong>B</strong></button>
+                <button type="button" data-command="italic" aria-label="Italic" aria-pressed="false"><em>I</em></button>
+                <button type="button" data-command="underline" aria-label="Underline" aria-pressed="false"><u>U</u></button>
+                <button type="button" data-command="insertUnorderedList" aria-label="Bullet list" aria-pressed="false"><span class="demo-list-icon" aria-hidden="true">☷</span></button>
+              </div>
+              <div class="demo-editor" contenteditable="true" role="textbox" aria-label="Editable Notepad demo" aria-multiline="true" spellcheck="false" data-placeholder="Start writing">
+                <p><strong>Portfolio refresh</strong></p>
+                <p><u>Goal</u></p>
+                <p>Make each project easy to understand at a glance, with more detail available for anyone who wants to look closer.</p>
+                <p><u>What to improve</u></p>
+                <ul><li>Choose screenshots that show the project in use</li><li>Keep descriptions clear and specific</li><li>Use consistent spacing and color</li><li>Make important links easy to spot</li></ul>
+                <p><u>Keep in mind</u></p>
+                <ul><li>Show how each project <strong>works</strong>, <em>not just</em> what it looks like</li><li>Leave enough space for the details to breathe</li></ul>
+              </div>
+            </div>
+          </div>
+          <figcaption><span><strong>Notepad</strong><small>A larger space for plans and longer notes.</small></span></figcaption>
         </figure>
       </div>
     </section>
@@ -191,5 +234,106 @@
         lastTrailPoint = { x: event.clientX, y: event.clientY };
       }, { passive: true });
     })();
-  </script></body>
+  </script>  <script>
+    (() => {
+      const allowedTags = new Set(["B", "STRONG", "I", "EM", "U", "UL", "LI", "P", "DIV", "BR"]);
+      const cleanHTML = (value) => {
+        const template = document.createElement("template");
+        template.innerHTML = value;
+        const cleanNode = (node) => {
+          if (node.nodeType === Node.TEXT_NODE) return document.createTextNode(node.textContent);
+          if (node.nodeType !== Node.ELEMENT_NODE) return document.createDocumentFragment();
+          if (!allowedTags.has(node.tagName)) {
+            const fragment = document.createDocumentFragment();
+            [...node.childNodes].forEach((child) => fragment.append(cleanNode(child)));
+            return fragment;
+          }
+          const element = document.createElement(node.tagName.toLowerCase());
+          [...node.childNodes].forEach((child) => element.append(cleanNode(child)));
+          return element;
+        };
+        const result = document.createDocumentFragment();
+        [...template.content.childNodes].forEach((node) => result.append(cleanNode(node)));
+        const holder = document.createElement("div");
+        holder.append(result);
+        return holder.innerHTML;
+      };
+
+      document.querySelectorAll("[data-note-demo]").forEach((demo) => {
+        const editor = demo.querySelector(".demo-editor");
+        const status = demo.querySelector(".demo-saved");
+        const key = "quicknote-web-demo-" + demo.dataset.noteDemo;
+        const initial = editor.innerHTML;
+        let saveTimer;
+
+        try {
+          const saved = localStorage.getItem(key);
+          if (saved) editor.innerHTML = cleanHTML(saved);
+        } catch (_) {}
+
+        const save = () => {
+          status.textContent = "SAVING";
+          clearTimeout(saveTimer);
+          saveTimer = setTimeout(() => {
+            try {
+              localStorage.setItem(key, cleanHTML(editor.innerHTML));
+              status.textContent = "SAVED HERE";
+            } catch (_) {
+              status.textContent = "DEMO";
+            }
+          }, 250);
+        };
+
+        demo.querySelectorAll("[data-command]").forEach((button) => {
+          button.addEventListener("pointerdown", (event) => event.preventDefault());
+          button.addEventListener("click", () => {
+            editor.focus();
+            document.execCommand(button.dataset.command, false, null);
+            save();
+            updateToolbar();
+          });
+        });
+
+        const updateToolbar = () => {
+          demo.querySelectorAll("[data-command]").forEach((button) => {
+            const active = document.queryCommandState(button.dataset.command);
+            button.classList.toggle("is-active", active);
+            button.setAttribute("aria-pressed", String(active));
+          });
+        };
+
+        editor.addEventListener("input", save);
+        editor.addEventListener("keyup", updateToolbar);
+        editor.addEventListener("mouseup", updateToolbar);
+        editor.addEventListener("focus", updateToolbar);
+        document.addEventListener("selectionchange", () => {
+          if (document.activeElement === editor) updateToolbar();
+        });
+        editor.addEventListener("paste", (event) => {
+          event.preventDefault();
+          const text = (event.clipboardData || window.clipboardData).getData("text/plain");
+          document.execCommand("insertText", false, text);
+          save();
+        });
+        editor.addEventListener("drop", (event) => {
+          event.preventDefault();
+          const text = event.dataTransfer && event.dataTransfer.getData("text/plain");
+          if (text) document.execCommand("insertText", false, text);
+          save();
+        });
+
+        const reset = demo.querySelector(".demo-close");
+        if (reset) {
+          reset.addEventListener("click", () => {
+            editor.innerHTML = initial;
+            try { localStorage.removeItem(key); } catch (_) {}
+            status.textContent = "DEMO";
+            editor.focus();
+            save();
+          });
+        }
+      });
+    })();
+  </script>
+</body>
 </html>
