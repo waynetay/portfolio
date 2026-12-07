@@ -1333,3 +1333,52 @@ h1 span, h2 span { color: var(--text); }
     max-height: 400px;
   }
 }
+
+
+/* Keep the interactive demos fixed in place; long notes scroll inside. */
+.demo-window-quick,
+.demo-window-notepad {
+  box-sizing: border-box;
+  height: 440px;
+  min-height: 0;
+  max-height: 440px;
+  flex: 0 0 440px;
+}
+.demo-window-quick .demo-editor,
+.demo-window-notepad .demo-editor,
+.demo-notepad-content .demo-editor {
+  box-sizing: border-box;
+  min-height: 0;
+  height: auto;
+  flex: 1 1 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.demo-notepad-content {
+  min-height: 0;
+  flex: 1 1 auto;
+  overflow: hidden;
+}
+.demo-notepad-content .demo-toolbar { flex: 0 0 auto; }
+.demo-toolbar button.is-active {
+  border-color: rgba(255,255,255,.22);
+  background: #3a3a42;
+  color: #f1f0f4;
+}
+@media (max-width: 760px) {
+  .demo-window-quick,
+  .demo-window-notepad {
+    height: 420px;
+    max-height: 420px;
+    flex-basis: 420px;
+  }
+}
+@media (max-width: 560px) {
+  .demo-window-quick,
+  .demo-window-notepad {
+    height: 400px;
+    max-height: 400px;
+    flex-basis: 400px;
+  }
+}
