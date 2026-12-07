@@ -1150,7 +1150,7 @@ h1 span, h2 span { color: var(--text); }
   border-radius: 14px;
   background: #202128;
   color: #c8c7d0;
-  font: 400 14px/1.5 Inter, -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+  font: 400 14px/1.5 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
   outline: none;
   caret-color: #3983f4;
 }
@@ -1273,7 +1273,7 @@ h1 span, h2 span { color: var(--text); }
 }
 
 
-/* Fixed-size, typeable demo windows with a consistent Inter writing face. */
+/* Fixed-size, typeable demo windows using the macOS system writing face. */
 .demo-window-quick,
 .demo-window-notepad {
   height: 440px;
