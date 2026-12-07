@@ -1091,7 +1091,7 @@ h1 span, h2 span { color: var(--text); }
   letter-spacing: .08em;
   white-space: nowrap;
 }
-.demo-close {
+.demo-reset {
   width: 28px;
   height: 28px;
   margin-left: 4px;
@@ -1101,10 +1101,12 @@ h1 span, h2 span { color: var(--text); }
   border-radius: 50%;
   background: rgba(255,255,255,.08);
   color: #bbb9c2;
-  font: 400 1.15rem/1 inherit;
+  font-family: inherit;
+  font-size: 1.15rem;
+  line-height: 1;
   cursor: pointer;
 }
-.demo-close:hover { background: rgba(255,255,255,.14); color: white; }
+.demo-reset:hover { background: rgba(255,255,255,.14); color: white; }
 .demo-toolbar {
   min-height: 42px;
   padding: 7px 13px 3px;
@@ -1122,13 +1124,15 @@ h1 span, h2 span { color: var(--text); }
   border-radius: 7px;
   background: rgba(255,255,255,.025);
   color: #d2d0d8;
-  font: 500 .83rem/1 inherit;
+  font-family: inherit;
+  font-size: .83rem;
+  line-height: 1;
   cursor: pointer;
   transition: background .15s ease, border-color .15s ease, color .15s ease;
 }
 .demo-toolbar button:hover { background: rgba(255,255,255,.08); }
 .demo-toolbar button:focus-visible,
-.demo-close:focus-visible { outline: 2px solid var(--accent-light); outline-offset: 2px; }
+.demo-reset:focus-visible { outline: 2px solid var(--accent-light); outline-offset: 2px; }
 .demo-toolbar button.is-active {
   border-color: rgba(255,255,255,.2);
   background: #34343d;
