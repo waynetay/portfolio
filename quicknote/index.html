@@ -7,7 +7,7 @@
   <meta name="description" content="quicknote is a macOS notes app with a floating Quick Note, full Notepad, rich text, bullet lists, and local autosave.">
   <title>quicknote — Notes, right when you need them</title>
   <link rel="icon" href="../assets/images/AppIcon.png">
-  <link rel="stylesheet" href="styles.css?v=34">
+  <link rel="stylesheet" href="styles.css?v=35">
 </head>
 <body>
   <header class="site-header">
@@ -99,7 +99,6 @@
               <button type="button" data-command="bold" aria-label="Bold" aria-pressed="false"><strong>B</strong></button>
               <button type="button" data-command="italic" aria-label="Italic" aria-pressed="false"><em>I</em></button>
               <button type="button" data-command="underline" aria-label="Underline" aria-pressed="false"><u>U</u></button>
-              <button type="button" data-command="strikeThrough" aria-label="Strikethrough" aria-pressed="false"><s>S</s></button>
               <button type="button" data-command="insertUnorderedList" aria-label="Bullet list" aria-pressed="false"><span class="demo-list-icon" aria-hidden="true"><svg viewBox="0 0 18 18"><circle cx="3" cy="4" r="1"/><circle cx="3" cy="9" r="1"/><circle cx="3" cy="14" r="1"/><path d="M7 4h8M7 9h8M7 14h8"/></svg></span></button>
             </div>
             <div class="demo-editor" contenteditable="true" role="textbox" aria-label="Editable Quick Note demo" aria-multiline="true" spellcheck="false" data-placeholder="Write a quick note">
@@ -129,7 +128,6 @@
                 <button type="button" data-command="bold" aria-label="Bold" aria-pressed="false"><strong>B</strong></button>
                 <button type="button" data-command="italic" aria-label="Italic" aria-pressed="false"><em>I</em></button>
                 <button type="button" data-command="underline" aria-label="Underline" aria-pressed="false"><u>U</u></button>
-              <button type="button" data-command="strikeThrough" aria-label="Strikethrough" aria-pressed="false"><s>S</s></button>
                 <button type="button" data-command="insertUnorderedList" aria-label="Bullet list" aria-pressed="false"><span class="demo-list-icon" aria-hidden="true"><svg viewBox="0 0 18 18"><circle cx="3" cy="4" r="1"/><circle cx="3" cy="9" r="1"/><circle cx="3" cy="14" r="1"/><path d="M7 4h8M7 9h8M7 14h8"/></svg></span></button>
               </div>
               <div class="demo-editor" contenteditable="true" role="textbox" aria-label="Editable Notepad demo" aria-multiline="true" spellcheck="false" data-placeholder="Start writing">
@@ -239,7 +237,7 @@
     })();
   </script>  <script>
     (() => {
-      const allowedTags = new Set(["B", "STRONG", "I", "EM", "U", "S", "STRIKE", "UL", "LI", "P", "DIV", "BR"]);
+      const allowedTags = new Set(["B", "STRONG", "I", "EM", "U", "UL", "LI", "P", "DIV", "BR"]);
       const cleanHTML = (value) => {
         const template = document.createElement("template");
         template.innerHTML = value;
