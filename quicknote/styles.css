@@ -1274,7 +1274,6 @@ h1 span, h2 span { color: var(--text); }
 
 
 /* Fixed-size, typeable demo windows with a consistent Inter writing face. */
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 .demo-window-quick,
 .demo-window-notepad {
   height: 440px;
@@ -1292,7 +1291,7 @@ h1 span, h2 span { color: var(--text); }
   flex: 1 1 auto;
   overflow-y: auto;
   overscroll-behavior: contain;
-  font-family: "Inter", sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
   font-size: 14px;
   font-weight: 400;
   line-height: 1.65;
@@ -1300,7 +1299,7 @@ h1 span, h2 span { color: var(--text); }
 .demo-notepad-content .demo-editor {
   min-height: 0;
   height: auto;
-  font-family: "Inter", sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
   font-size: 14px;
   font-weight: 400;
 }
